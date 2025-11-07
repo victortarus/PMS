@@ -1,0 +1,5 @@
+username,email,firstName,lastName,roles
+wanag001,wanag001@mymail.unisa.edu.au,wanag001,wanag001,student
+john.doe,john.doe@example.com,john,doe,admin
+john.smith,john.smith@example.com,john,smith,client
+
