@@ -1,6 +1,6 @@
-// const API_BASE_URL = "https://proj-api.avaberg.com/api";
+const API_BASE_URL = "https://proj-api.avaberg.com/api";
 // const API_BASE_URL = "http://192.168.10.131:4000/api";
-const API_BASE_URL = "http://localhost:4000/api";
+// const API_BASE_URL = "http://localhost:4000/api";
 
 // Render api url
 
